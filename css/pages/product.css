@@ -1,0 +1,51 @@
+.product-reviews {
+  margin-top: var(--spacing-2xl);
+}
+
+.review-card {
+  padding: var(--spacing-md);
+  background: var(--clr-bg-alt);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.review-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--clr-primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+}
+
+.review-author {
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+}
+
+.review-date {
+  font-size: var(--fs-xs);
+  color: var(--clr-text-muted);
+  margin-left: auto;
+}
+
+.review-text {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-secondary);
+  line-height: 1.6;
+}
+
+.related-products {
+  margin-top: var(--spacing-3xl);
+}

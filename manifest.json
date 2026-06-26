@@ -1,0 +1,21 @@
+{
+  "name": "NOTA2 - Gaming Marketplace",
+  "short_name": "NOTA2",
+  "description": "El marketplace definitivo para la comunidad gamer. Compra y vende cuentas, ítems, moneda virtual y más.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#6c5ce7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "shopping", "entertainment"],
+  "lang": "es",
+  "scope": "."
+}

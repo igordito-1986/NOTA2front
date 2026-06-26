@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  <g transform="translate(180, 120)">
+    <rect x="-30" y="-10" width="60" height="40" rx="4" fill="#2d2d5e"/>
+    <circle cx="-10" cy="10" r="4" fill="#6c5ce7"/>
+    <rect x="10" y="0" width="20" height="20" rx="2" fill="#6c5ce7" opacity="0.5"/>
+  </g>
+  <text x="200" y="180" text-anchor="middle" fill="#6c6c8a" font-family="sans-serif" font-size="14">Sin imagen</text>
+</svg>

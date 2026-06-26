@@ -1,0 +1,98 @@
+:root {
+  --clr-primary: #6c5ce7;
+  --clr-primary-hover: #5a4bd1;
+  --clr-primary-light: #a29bfe;
+  --clr-secondary: #fd79a8;
+  --clr-secondary-hover: #e86a99;
+  --clr-accent: #00cec9;
+  --clr-accent-hover: #00b5b0;
+
+  --clr-success: #00b894;
+  --clr-warning: #fdcb6e;
+  --clr-error: #e17055;
+  --clr-info: #74b9ff;
+
+  --clr-bg: #0f0f1a;
+  --clr-bg-alt: #1a1a2e;
+  --clr-bg-card: #16213e;
+  --clr-bg-hover: #1f2b47;
+  --clr-surface: #1e1e36;
+  --clr-border: #2d2d5e;
+  --clr-border-light: #3d3d6e;
+
+  --clr-text: #e8e8f0;
+  --clr-text-secondary: #a0a0b8;
+  --clr-text-muted: #6c6c8a;
+  --clr-text-inverse: #0f0f1a;
+
+  --clr-star: #fdcb6e;
+  --clr-online: #00b894;
+  --clr-offline: #636e72;
+
+  --ff-primary: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --ff-mono: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.5rem;
+  --fs-3xl: 1.875rem;
+  --fs-4xl: 2.25rem;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 20px rgba(108, 92, 231, 0.3);
+
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal-backdrop: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+}
+
+[data-theme="light"] {
+  --clr-bg: #f8f9fa;
+  --clr-bg-alt: #ffffff;
+  --clr-bg-card: #ffffff;
+  --clr-bg-hover: #f0f0f5;
+  --clr-surface: #f0f0f5;
+  --clr-border: #d0d0e0;
+  --clr-border-light: #e0e0ef;
+
+  --clr-text: #1a1a2e;
+  --clr-text-secondary: #555570;
+  --clr-text-muted: #8888a0;
+  --clr-text-inverse: #e8e8f0;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.15);
+}
